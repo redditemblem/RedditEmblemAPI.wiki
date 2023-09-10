@@ -1,0 +1,23 @@
+This wiki provides detailed technical information about interactivity between a Reddit Emblem team’s Google Sheet and the Maps web application. If you have questions, feedback, or concerns about anything Maps related, you can connect with myself and other users over on our https://discord.gg/d3N7TXZMq9[dedicated Discord server].
+
+There is a working “Team Example” sheet and map set up to accompany this documentation; you’ll find it in the Quick Links section below. If you are just starting out and are unfamiliar with Maps and how it works, I recommend beginning by checking out the UI to get a feel for it. Afterwards, read this documentation starting from the top.
+
+=== Quick Links
+==== Discussion 🗩
+https://discord.gg/d3N7TXZMq9[Reddit Emblem Maps Discord server]
+
+==== Companion Documentation 📚
+https://docs.google.com/spreadsheets/u/0/d/1Ee-eXo9WSjfCb-Eve9Og63ivyAdGqQ7188aaaQTLc6U/edit[Reddit Emblem Maps Documentation: Effects]
+
+==== Example Sheet & Display 🔍
+https://docs.google.com/spreadsheets/u/0/d/10OGJGY4RcLemNcdoGVTrwoc6qJQyv5ONMK09VUyFptc/edit[RE Maps: Team Example sheet]
+
+link:++https://redditemblem.github.io/#!/TeamExample/map/++[Reddit Emblem Maps - Team Example]
+
+link:++https://redditemblem.github.io/#!/++[Reddit Emblem Maps - Homepage]
+
+==== GitHub Repositories 💻
+https://github.com/redditemblem/RedditEmblemAPI[Reddit Emblem Maps API GitHub Repo]
+
+https://github.com/redditemblem/redditemblem.github.io[Reddit Emblem Maps UI GitHub Repo]
+
